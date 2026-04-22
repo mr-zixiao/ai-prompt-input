@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm add:*)",
+      "Bash(pnpm run dev)",
+      "Bash(pnpm run build)",
+      "Bash(powershell:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(pnpm build:*)",
+      "Bash(curl:*)",
+      "Bash(pnpm lint:*)",
+      "Bash(cd:*)",
+      "Bash(git -C \"I:\\\\ai-prompt-input\" status)",
+      "Bash(git -C \"I:\\\\ai-prompt-input\" diff)",
+      "Bash(git -C \"I:\\\\ai-prompt-input\" add lib/ai-optimize.ts components/markdown-editor.tsx components/markdown-preview.tsx)",
+      "Bash(git -C \"I:\\\\ai-prompt-input\" commit -m \"$\\(cat <<''EOF''\nfeat: 新增 AI 优化功能\n\n- 集成 DeepSeek API 进行内容流式优化\n- 支持取消请求（关闭弹窗时中止）\n- 优化结果自动滚动到底部\n- 防止 prompt 注入攻击\n- 优化预览区域文本样式\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git -C \"I:\\\\ai-prompt-input\" push)",
+      "Bash(pnpm dev:*)",
+      "Bash(mkdir -p ~/.pua)",
+      "Read(//c/Users/mazix/.pua/**)",
+      "Read(//d I:/**)",
+      "Bash(dir /s /b tailwind.config.*)"
+    ]
+  }
+}
